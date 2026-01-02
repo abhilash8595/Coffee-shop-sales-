@@ -31,3 +31,15 @@ Interactive pivot-based dashboard
 Clear visualizations for quick insights
 Easy-to-understand charts for stakeholders
 Filters to analyze data dynamically
+
+📂 Dataset Information
+File Type: Excel (.xlsx)
+Dataset: Coffee Shop Sales Transactions
+
+Data Fields Include:
+Order Date
+Product Name
+Category
+Quantity Sold
+Unit Price
+Total Sales
